@@ -17,3 +17,17 @@ Estudiante de octavo semestre de Ingeniería de Sistemas con énfasis en el desa
 * CSS
 * Drupal
 * Javascript
+
+### Álvaro David Pongutá Moreno
+![](https://avatars1.githubusercontent.com/u/41299575?s=200&v=4)
+
+Soy Ingeniero de Sistemas de la Pontificia Universidad Javeriana, actualemnte estoy cursando el 9no semestre. Durante la carrera he realizado dos énfasis, Construcción de Software y Sistemas de Información.
+
+### Skills
+
+* C++
+* Java
+* C#
+* SQL
+* HTML5 (HTML, CSS, JS)
+* PHP
