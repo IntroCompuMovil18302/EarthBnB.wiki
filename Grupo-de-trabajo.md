@@ -1,6 +1,6 @@
 ## Jesús G. Pineda Arteaga (Jesúspinarte)
 
-![](https://avatars0.githubusercontent.com/u/30247058?s=400&u=39cf7fa1a211019933df6618024467951d03a193&s=150)
+![](https://avatars0.githubusercontent.com/u/30247058?s=150&u=39cf7fa1a211019933df6618024467951d03a193&v=4)
 
 Estudiante de octavo semestre de Ingeniería de Sistemas con énfasis en el desarrollo y la construcción de software en la Pontificia Universidad Javeriana. Me enfoco principalmente en la progrmación, aunque tengo una gran afición por el diseño de software, y externo a la ingeniería me gusta la lectura, el desarrollo de proyectos audiovisual y el diseño.
 
