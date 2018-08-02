@@ -33,7 +33,8 @@ Soy Ingeniero de Sistemas de la Pontificia Universidad Javeriana, actualemnte es
 * PHP
 
 ### Juan Felipe Hernández (JuanHernandez2)
-![](https://avatars1.githubusercontent.com/u/JuanHernandez2)
+![](https://avatars1.githubusercontent.com/u/41761091?s=200&v=4)
+
 
 Soy estudiante de Ingeniería de Sistemas de la Pontificia Universidad Javeriana de 9no semestre con enfasis construcción de Software y sistemas de información, tengo un gran gusto por la arquitectura y el diseño de software y la programación.
 
