@@ -31,3 +31,20 @@ Soy Ingeniero de Sistemas de la Pontificia Universidad Javeriana, actualemnte es
 * SQL
 * HTML5 (HTML, CSS, JS)
 * PHP
+
+### Juan Felipe Hernández (JuanHernandez2)
+![](https://avatars1.githubusercontent.com/u/JuanHernandez2)
+
+Soy estudiante de Ingeniería de Sistemas de la Pontificia Universidad Javeriana de 9no semestre con enfasis construcción de Software y sistemas de información, tengo un gran gusto por la arquitectura y el diseño de software y la programación.
+
+### Skills
+
+* Java EE
+* Java
+* Python
+* C++
+* C#
+*.NET
+* SQL
+* HTML5 (HTML, CSS, JS)
+* PHP
