@@ -52,7 +52,7 @@ Soy estudiante de Ingeniería de Sistemas de la Pontificia Universidad Javeriana
 
 ### Edwin Mauricio Vargas Ballesteros (MauricioVargasB)
 
-![](https://avatars0.githubusercontent.com/u/41761276?s=400&u=7adaa6063ee377b8abec7af52b926b6a8cb868df&v=4)
+![](https://avatars0.githubusercontent.com/u/41761276?s=200&u=7adaa6063ee377b8abec7af52b926b6a8cb868df&v=4)
 
 Estudiante de noveno semestre de Ingeniería de sistemas. Me encuentro realizando énfasis en la construcción de software y sistemas de información.
 Me describo como un ingeniero de sistemas con su mayor afín hacia la parte de programación en un proyecto.
