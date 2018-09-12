@@ -68,3 +68,4 @@ Además, como gustos externos a mis estudios, se encuentran los videojuegos y sa
 * HTML
 * CSS
 * Typescript
+* Python
